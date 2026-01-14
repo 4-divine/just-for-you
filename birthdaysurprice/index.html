@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💖</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOCK SCREEN -->
+<section id="lock">
+  <div class="lock-overlay">
+    <div class="lock-card">
+      <h1>💝 A Special Moment</h1>
+      <p>Enter the secret password</p>
+      <input type="password" id="password" placeholder="••••••">
+      <button onclick="unlock()">Enter ✨</button>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<section id="main" class="hidden">
+
+  <!-- STORY -->
+  <div id="story" class="story"></div>
+
+  <!-- PRE-GIFT GUIDELINE -->
+  <div class="box-section">
+    <p class="guide-text">Open the box… a little surprise is waiting just for you 🎁</p>
+
+    <p class="unveil-text">Happy Birthday Favour 💖</p>
+    <div class="gift-box" onclick="unveil()">🎁</div>
+    <p class="tap-text">Unveil Surprise ✨</p>
+  </div>
+
+  <!-- POST-GIFT GUIDELINE -->
+  <p id="galleryGuide" class="guide-text hidden">
+    Tap each picture and see how special you truly are 💖
+  </p>
+
+  <!-- IMAGE GALLERY -->
+  <div id="gallery" class="gallery hidden">
+    <div class="photo" onclick="openImage(1)">
+      <img src="babe1.jpg">
+    </div>
+    <div class="photo center" onclick="openImage(2)">
+      <img src="babe2.jpg">
+    </div>
+    <div class="photo" onclick="openImage(3)">
+      <img src="babe3.jpg">
+    </div>
+  </div>
+
+  <!-- IMAGE MODAL -->
+  <div id="modal">
+    <div class="modal-card">
+      <img id="modalImg">
+      <p id="modalText"></p>
+      <button onclick="closeModal()">Close 💖</button>
+    </div>
+  </div>
+
+  <!-- MESSAGE -->
+  <div class="message">
+    <h3>Leave me a message 💌</h3>
+    <textarea placeholder="Write from your heart…"></textarea>
+    <button onclick="fakeSend()">Send ❤️</button>
+  </div>
+
+</section>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
